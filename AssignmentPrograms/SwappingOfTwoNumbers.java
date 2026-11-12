@@ -22,3 +22,5 @@ public class SwappingOfTwoNumbers {
         System.out.println("Enter the value of B: "+value2);
     }
 }
+
+//checked

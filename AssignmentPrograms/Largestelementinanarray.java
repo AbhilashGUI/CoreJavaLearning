@@ -19,3 +19,5 @@ public class Largestelementinanarray {
         System.out.println("The Largest element in an array: "+largest);
     }
 }
+
+//checked

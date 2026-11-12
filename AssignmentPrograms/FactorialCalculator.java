@@ -18,3 +18,5 @@ public class FactorialCalculator {
         System.out.println("Factorial of a number "+ number + " is: "+fact);
     }
 }
+
+//checked

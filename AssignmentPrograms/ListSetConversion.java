@@ -2,7 +2,7 @@ package AssignmentPrograms;
 
 import java.util.*;
 
-public class ListSetCoversion {
+public class ListSetConversion {
 
     public static void main(String[] args)
     {

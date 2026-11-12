@@ -21,3 +21,4 @@ public class Smallestelementinanarray
 
     }
 }
+//checked

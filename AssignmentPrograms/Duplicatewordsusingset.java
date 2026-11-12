@@ -26,3 +26,5 @@ public class Duplicatewordsusingset {
         System.out.println("Duplicate words :"+duplicatewords);
     }
 }
+
+//checked

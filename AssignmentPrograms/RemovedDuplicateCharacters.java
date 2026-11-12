@@ -19,3 +19,5 @@ public class RemovedDuplicateCharacters {
             System.out.println("After removing the duplicate characters: "+result);
         }
     }
+
+//checked

@@ -22,3 +22,5 @@ public class SwappingOfTwoNumbersusingArithmeticOperators {
         System.out.println("Enter the value 2: "+value2);
     }
 }
+
+//checked

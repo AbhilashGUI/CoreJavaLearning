@@ -20,3 +20,6 @@ public class MaxMinfromlist {
         System.out.println("Minimum number: "+Minimum);
     }
 }
+
+
+//checked

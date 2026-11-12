@@ -28,3 +28,5 @@ public class ReverseWord {
         System.out.println(reversedstring);
     }
 }
+
+//checked

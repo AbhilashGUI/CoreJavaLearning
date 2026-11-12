@@ -28,8 +28,10 @@ public class DuplicateCharacters {
             {
                 System.out.println(currentchar+ "="+count);
             }
-            sc.close();
-        }
 
+        }
+        sc.close();
     }
 }
+
+//checked

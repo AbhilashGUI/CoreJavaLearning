@@ -10,15 +10,14 @@ public class SumOfDigits {
         Scanner sc=new Scanner(System.in);
         int number=sc.nextInt();
 
-        int i=0,rem=0;
-        int sum=0;
+        int rem,sum=0;
 
         while (number>0)
         {
             rem=number%10;
             sum=sum+rem;
             number=number/10;
-            i++;
+
         }
 
        System.out.println("Sum of the digits: "+sum);
@@ -26,3 +25,5 @@ public class SumOfDigits {
 
     }
 }
+
+//checked

@@ -22,3 +22,5 @@ public class CommonElementsUsingSet {
         System.out.println("CommonElements: "+Commonelements);
     }
 }
+
+//checked

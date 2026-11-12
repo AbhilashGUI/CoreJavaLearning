@@ -9,8 +9,8 @@ public class PalindromeCheck {
 
         int temp,remainder,sum=0;
         System.out.println("Enter the number");
-        Scanner scanner=new Scanner(System.in);
-        int number=scanner.nextInt();
+        Scanner sc=new Scanner(System.in);
+        int number=sc.nextInt();
         temp=number;
 
         while (number>0)
@@ -30,3 +30,5 @@ public class PalindromeCheck {
         }
     }
 }
+
+//checked

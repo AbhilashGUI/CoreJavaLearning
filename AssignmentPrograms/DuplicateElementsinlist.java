@@ -33,3 +33,5 @@ public class DuplicateElementsinlist {
         System.out.println("Duplicate numbers: "+duplicatenumbers);
     }
 }
+
+//checked

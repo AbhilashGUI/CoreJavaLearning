@@ -7,10 +7,11 @@ public class PalindromeCheck2 {
     public static void main(String[] args)
     {
         String Original,Reverse="";
-        System.out.println("Enter the Number/String");
+        System.out.println("Enter the String");
         Scanner sc=new Scanner(System.in);
         Original=sc.nextLine();
         int length=Original.length();
+        System.out.println(length);
 
         for (int i=Original.length()-1;i>=0;i--)
         {
