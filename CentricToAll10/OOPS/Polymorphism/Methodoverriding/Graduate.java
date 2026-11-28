@@ -4,6 +4,6 @@ public class Graduate extends Education{
 
     void enlightment()
     {
-        System.out.println("Exploring the career opportunities");
+        System.out.println("Exploring in building the realtime projects");
     }
 }

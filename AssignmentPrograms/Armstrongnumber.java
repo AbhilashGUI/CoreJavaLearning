@@ -19,7 +19,7 @@ public class Armstrongnumber {
         while (number>0)
         {
             remainder=number%10;
-            sum=sum+(remainder*remainder*remainder*remainder);
+            sum=sum+(remainder*remainder*remainder);
             number=number/10;
         }
         if (temp==sum)

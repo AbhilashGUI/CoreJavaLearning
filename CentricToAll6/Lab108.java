@@ -7,7 +7,7 @@ public class Lab108 {
 
 
         System.out.println("Continents are listed below");
-        for (int i = 0; i < continents.length - 1; i++) {
+        for (int i = 0; i <= continents.length - 1; i++) {
             System.out.println(continents[i]);
         }
 

@@ -14,7 +14,7 @@ public class StringLengthCount
        //Count the length of an integer: Convert it to string and then retrieve using a length method.
 
         int i=78632;
-        String str=Integer.toString(78632);
+        String str=Integer.toString(i);
         int lengthofint=str.length();
         System.out.println(lengthofint);
 

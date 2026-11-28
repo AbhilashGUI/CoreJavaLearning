@@ -7,7 +7,7 @@ public class Lab060 {
         1)for loop
         2}while loop
         3)do-while loop*/
-        //Note : Break statement is used with decision making statements like switch and loop statements too
+        //Note : Break statement is used with decision making , switch and loop statements too
         //Note: Jump statements like break and continue are  used with loop statements
 
 

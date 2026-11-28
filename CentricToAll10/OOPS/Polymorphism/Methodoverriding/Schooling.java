@@ -4,6 +4,6 @@ public class Schooling extends Education{
 
     void enlightment()
     {
-        System.out.println("Schooling is the base of building the focus and discipline");
+        System.out.println("Schooling is the base of building  focus and discipline");
     }
 }

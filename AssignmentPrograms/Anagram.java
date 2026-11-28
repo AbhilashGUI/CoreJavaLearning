@@ -7,6 +7,7 @@ public class Anagram {
     public static void main(String[] args)
     {
 
+        //Anagram is a word formed by rearranging the letters of another
         String str1="listen";
         String str2="silent";
 

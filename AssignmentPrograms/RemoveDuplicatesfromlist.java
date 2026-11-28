@@ -22,5 +22,5 @@ public class RemoveDuplicatesfromlist{
     }
 }
 
-//checked
+ //checked
 

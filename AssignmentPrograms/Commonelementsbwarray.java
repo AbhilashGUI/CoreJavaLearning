@@ -6,7 +6,7 @@ public class Commonelementsbwarray {
         int[] array1 = {10, 20, 30, 40, 50};
         int[] array2 = {30, 40, 60, 70, 80};
 
-        System.out.println("Common elements: ");
+        System.out.println("Common elements");
 
         for (int i=0;i<=array1.length-1;i++)
         {

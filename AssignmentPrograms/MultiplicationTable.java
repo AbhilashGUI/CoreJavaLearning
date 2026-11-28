@@ -18,4 +18,4 @@ public class MultiplicationTable {
     }
 }
 
-//checked
+ //checked

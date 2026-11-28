@@ -1,5 +1,7 @@
 package CentricToAll6;
 
+import java.util.Arrays;
+
 public class Lab104
 {
     //Understanding the difference between == operator and equals() method.
@@ -14,6 +16,8 @@ public class Lab104
 
         System.out.println(arr1.equals(arr2));
         //For arrays in integers, we don't compare the values, will compare the references which are not equal.
+
+        System.out.println(Arrays.equals(arr1,arr2));
 
         int[] arr3=arr1;
         System.out.println(arr3 == arr1);

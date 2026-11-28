@@ -32,4 +32,4 @@ public class SeparateEvenandOdd {
 }
 
 
-//checked
+ //checked

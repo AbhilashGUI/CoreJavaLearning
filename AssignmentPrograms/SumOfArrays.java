@@ -23,4 +23,4 @@ public class SumOfArrays {
     }
 }
 
-//checked
+ //checked

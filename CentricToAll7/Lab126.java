@@ -18,15 +18,15 @@ public class Lab126
 
     static int div(int input1, int input2)
     {
-        return input1%input2;
+        return input1/input2;
     }
     static double div(double input1, double input2)
     {
-        return input2%input1;
+        return input2/input1;
     }
     static double div(double input3,double input4,double input5)
     {
-        return input4%input5;
+        return input4/input5;
     }
 
 

@@ -21,4 +21,4 @@ public class FetchVowelsFromName {
 
     }
 }
-//checked
+ //checked

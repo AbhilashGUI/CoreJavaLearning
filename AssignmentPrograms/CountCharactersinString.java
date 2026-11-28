@@ -20,4 +20,5 @@ public class CountCharactersinString {
         sc.close();
     }
 }
+
 //checked

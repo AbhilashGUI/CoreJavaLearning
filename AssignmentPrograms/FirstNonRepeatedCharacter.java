@@ -33,6 +33,7 @@ public class FirstNonRepeatedCharacter {
         sc.close();
 
 
+
     }
 }
 //checked

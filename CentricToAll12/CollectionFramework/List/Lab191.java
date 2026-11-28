@@ -6,8 +6,8 @@ public class Lab191 {
     public static void main(String[] args) {
 
         //Collection framework:Focuses on main business logic
-        //List: Contains the collection of elements and index based methods to insert,update delete and search.
-        //It can have duplicate elements too.
+        //List: Contains the collection of elements and index based methods to insert,update, delete and search.
+
 
         //Note:List allows duplicate elements
 
@@ -22,5 +22,6 @@ public class Lab191 {
              System.out.println(Softdrinks.indexOf("Sprite"));//It returns the index
              System.out.println(Softdrinks.isEmpty());//It returns boolean value
              System.out.println(Fruitnames.get(4));
+
     }
 }

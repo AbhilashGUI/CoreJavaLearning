@@ -8,7 +8,7 @@ public class Lab107 {
         System.out.println("Reference location " + arr1);
 
         //Fetching the indexes in an array
-        for (int i = 0; i < arr1.length - 1; i++) {
+        for (int i = 0; i <= arr1.length-1 ; i++) {
             System.out.println("Indexes defined in an array " + arr1[i]);
 
         }

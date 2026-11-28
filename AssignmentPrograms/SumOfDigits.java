@@ -26,4 +26,4 @@ public class SumOfDigits {
     }
 }
 
-//checked
+ //checked

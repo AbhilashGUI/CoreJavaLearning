@@ -17,7 +17,7 @@ public class Lab129 {
 
     static void declinetraction() {
         for (int i = 0; i < 3; i++) {
-            System.out.println("Card got blocked, due to incorrect pin multiple times");
+            System.out.println("Card got blocked, due to incorrect pin entries multiple times");
         }
     }
         static void cashwithdrawl()

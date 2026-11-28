@@ -27,4 +27,4 @@ public class SwappingofThreeNumbersUsingArithmeticOperators {
     }
 }
 
-//checked
+ //checked

@@ -27,3 +27,5 @@ public class PalindromeCheck2 {
         }
     }
 }
+
+//checked
