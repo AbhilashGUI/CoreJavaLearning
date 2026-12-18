@@ -2,7 +2,6 @@ package AssignmentPrograms;
 
 import java.util.LinkedHashMap;
 import java.util.Map;
-import java.util.Set;
 
 public class UniquecharacterinString {
 
@@ -10,11 +9,10 @@ public class UniquecharacterinString {
     {
 
         String str="abhilash";
-        char[] currentchar =str.toCharArray();
 
         Map<Character,Integer> map=new LinkedHashMap<>();
 
-        for(Character c:currentchar)
+        for(Character c:str.toCharArray())
         {
             if (map.containsKey(c))
             {
@@ -24,12 +22,12 @@ public class UniquecharacterinString {
             {
                 map.put(c,1);
             }
-            Set<Character> set=map.keySet();
-            for (Character chrr:set)
+
+            for (Map.Entry<Character,Integer> entry:map.entrySet())
             {
-                if (map.get(chrr)==1)
+                if (entry.getValue()==1)
                 {
-                    System.out.println("First unique character: "+chrr);
+                    System.out.println("First unique character: "+ entry.getKey());
                     return;
                 }
             }

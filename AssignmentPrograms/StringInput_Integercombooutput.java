@@ -2,7 +2,6 @@ package AssignmentPrograms;
 
 import java.util.HashMap;
 import java.util.Map;
-import java.util.Set;
 
 public class StringInput_Integercombooutput {
 
@@ -11,26 +10,15 @@ public class StringInput_Integercombooutput {
 
         String str="aabbccc";
 
-        char[] currentchar=str.toCharArray();
-
         Map<Character,Integer> map=new HashMap<>();
 
-        for (char c:currentchar)
+        for (char c:str.toCharArray())
         {
-            if (map.containsKey(c))
-            {
-                map.put(c, map.get(c)+1);
-            }
-            else
-            {
-                map.put(c,1);
-            }
+            map.put(c,map.getOrDefault(c,0)+1);
         }
-
-        Set<Character> set=map.keySet();
-        for (Character chrr:set)
+        for (Map.Entry<Character,Integer> entry:map.entrySet())
         {
-            System.out.println(chrr+""+map.get(chrr));
+            System.out.println(entry.getKey() +" "+entry.getValue());
         }
 
     }
