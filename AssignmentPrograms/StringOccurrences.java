@@ -18,7 +18,7 @@ public class StringOccurrences {
             frequencymap.put(character, frequencymap.getOrDefault(character,0)+1);
         }
 
-        System.out.print("character occurrences");
+        System.out.println("character occurrences");
 
         for (Map.Entry<Character,Integer> entry : frequencymap.entrySet())
         {

@@ -6,7 +6,7 @@ public class FetchVowelsFromName {
     {
 
         String Name="Abhilash";
-        System.out.println("Vowels in the name: ");
+        System.out.println("Vowels in the name");
 
         for (int i=0;i<Name.length();i++)
         {

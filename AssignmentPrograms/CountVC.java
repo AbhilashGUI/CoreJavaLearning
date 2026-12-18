@@ -28,7 +28,7 @@ public class CountVC {
 
         System.out.println("Total characters in the String are :"+count);
         System.out.println("Total vowels in the String are :"+vcount);
-        System.out.println("Total constants in the String are :"+ccount);
+        System.out.println("Total consonants in the String are :"+ccount);
 
         }
 

@@ -9,7 +9,7 @@ public class SecondLargestNumberinanarray {
         int largest=numbers[0];
         int secondlargest=numbers[0];
 
-        for (int i=1;i<=numbers.length-1;i++)
+        for (int i=0;i<=numbers.length-1;i++)
         {
             if (numbers[i]>largest)
             {
