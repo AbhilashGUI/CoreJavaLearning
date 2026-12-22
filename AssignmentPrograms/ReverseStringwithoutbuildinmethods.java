@@ -1,6 +1,6 @@
 package AssignmentPrograms;
 
-public class ReverseString {
+public class ReverseStringwithoutbuildinmethods {
 
 
     //Each character in a String

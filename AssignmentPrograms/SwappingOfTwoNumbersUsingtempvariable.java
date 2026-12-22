@@ -2,7 +2,7 @@ package AssignmentPrograms;
 
 import java.util.Scanner;
 
-public class SwappingOfTwoNumbers {
+public class SwappingOfTwoNumbersUsingtempvariable {
 
     public static void main(String[] args)
     {

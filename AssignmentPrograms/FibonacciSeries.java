@@ -13,12 +13,14 @@ public class FibonacciSeries {
         Scanner sc=new Scanner(System.in);
         int count=sc.nextInt();
 
-        for (int i=0;i<=count;i++)
+        for (int i=0;i<count;i++)
         {
+
+            System.out.println(num1);
+
             int result=num1+num2;
             num1=num2;
             num2=result;
-            System.out.println(num1);
         }
         sc.close();
 

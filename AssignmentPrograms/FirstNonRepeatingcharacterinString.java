@@ -3,7 +3,7 @@ package AssignmentPrograms;
 import java.util.LinkedHashMap;
 import java.util.Map;
 
-public class UniquecharacterinString {
+public class FirstNonRepeatingcharacterinString {
 
     public static void main(String[] args)
     {

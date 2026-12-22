@@ -4,6 +4,8 @@ import java.util.*;
 
 public class CommonElementsUsingSet {
 
+    //Intersection of two arrays
+
     public static void main(String[] args)
     {
         List<Integer> list1=new ArrayList<>(Arrays.asList(10,20,30,40,50));
